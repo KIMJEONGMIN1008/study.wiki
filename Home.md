@@ -13,6 +13,6 @@ Welcome to the study wiki!
 ### 용어 목록
 * 용어 1
 * 용어 2
- * 용어 2-1
+   * 용어 2-1
 # 문서링크
 [Test](https://github.com/KIMJEONGMIN1008/study)
